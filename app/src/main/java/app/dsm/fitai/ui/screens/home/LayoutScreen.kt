@@ -5,6 +5,7 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.AccountCircle
+import androidx.compose.material.icons.filled.BarChart
 import androidx.compose.material.icons.filled.ExitToApp
 import androidx.compose.material.icons.filled.Notifications
 import androidx.compose.material3.*
@@ -29,6 +30,7 @@ fun LayoutScreen(
     showStepsCard: Boolean = true,
     navigateToLogin: () -> Unit = {},
     navigateToProfileEdit: () -> Unit = {},
+    navigateToStatistics: () -> Unit = {},
     content: @Composable ColumnScope.() -> Unit
 ) {
 
@@ -82,7 +84,15 @@ fun LayoutScreen(
                 },
                 actions = {
 
-                    IconButton(onClick = {navigateToProfileEdit()}) {
+                    IconButton(onClick = { navigateToStatistics() }) {
+                        Icon(
+                            Icons.Default.BarChart,
+                            contentDescription = stringResource(R.string.layout_statistics_desc),
+                            modifier = Modifier.size(32.dp)
+                        )
+                    }
+
+                    IconButton(onClick = { navigateToProfileEdit() }) {
                         Icon(
                             Icons.Default.AccountCircle,
                             contentDescription = stringResource(R.string.layout_edit_profile_desc),

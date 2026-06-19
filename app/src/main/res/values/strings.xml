@@ -75,6 +75,7 @@
     <!-- Layout -->
     <string name="layout_welcome_user">Bienvenido, %1$s</string>
     <string name="layout_default_user">Usuario</string>
+    <string name="layout_statistics_desc">Estadísticas</string>
     <string name="layout_edit_profile_desc">Editar perfil</string>
     <string name="layout_logout_desc">Salir</string>
     <string name="layout_steps_today">Pasos de hoy</string>

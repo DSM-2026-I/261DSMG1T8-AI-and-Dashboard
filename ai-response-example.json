@@ -1,0 +1,197 @@
+{
+	"success": true,
+	"routine": {
+		"name": "Rutina",
+		"objective": "hipertrofia",
+		"days": [
+			{
+				"dayName": "Día 1: Pecho y Tríceps",
+				"exercises": [
+					{
+						"name": "Press Banca con Barra",
+						"muscleGroup": "Pecho",
+						"sets": 4,
+						"reps": "8-12",
+						"restSeconds": 90,
+						"weight": 70
+					},
+					{
+						"name": "Press Inclinado con Mancuernas",
+						"muscleGroup": "Pecho",
+						"sets": 4,
+						"reps": "8-12",
+						"restSeconds": 90,
+						"weight": 20
+					},
+					{
+						"name": "Aperturas en Máquina (Pec Deck)",
+						"muscleGroup": "Pecho",
+						"sets": 3,
+						"reps": "10-15",
+						"restSeconds": 60,
+						"weight": 40
+					},
+					{
+						"name": "Extensiones de Tríceps en Polea Alta (cuerda)",
+						"muscleGroup": "Tríceps",
+						"sets": 4,
+						"reps": "10-15",
+						"restSeconds": 60,
+						"weight": 25
+					},
+					{
+						"name": "Fondos en Paralelas (o en máquina asistida)",
+						"muscleGroup": "Tríceps",
+						"sets": 3,
+						"reps": "8-12",
+						"restSeconds": 90,
+						"weight": 0
+					}
+				]
+			},
+			{
+				"dayName": "Día 2: Espalda y Bíceps",
+				"exercises": [
+					{
+						"name": "Jalón al Pecho con Agarre Ancho",
+						"muscleGroup": "Espalda",
+						"sets": 4,
+						"reps": "8-12",
+						"restSeconds": 90,
+						"weight": 60
+					},
+					{
+						"name": "Remo con Barra (Pendlay)",
+						"muscleGroup": "Espalda",
+						"sets": 4,
+						"reps": "8-12",
+						"restSeconds": 90,
+						"weight": 60
+					},
+					{
+						"name": "Remo en Máquina (Agarre Neutro)",
+						"muscleGroup": "Espalda",
+						"sets": 3,
+						"reps": "10-15",
+						"restSeconds": 60,
+						"weight": 50
+					},
+					{
+						"name": "Curl de Bíceps con Barra Z",
+						"muscleGroup": "Bíceps",
+						"sets": 4,
+						"reps": "10-15",
+						"restSeconds": 60,
+						"weight": 25
+					},
+					{
+						"name": "Curl Martillo con Mancuernas",
+						"muscleGroup": "Bíceps",
+						"sets": 3,
+						"reps": "10-15",
+						"restSeconds": 60,
+						"weight": 12
+					}
+				]
+			},
+			{
+				"dayName": "Día 3: Pierna",
+				"exercises": [
+					{
+						"name": "Sentadilla con Barra",
+						"muscleGroup": "Pierna",
+						"sets": 4,
+						"reps": "8-12",
+						"restSeconds": 90,
+						"weight": 80
+					},
+					{
+						"name": "Prensa de Piernas",
+						"muscleGroup": "Pierna",
+						"sets": 3,
+						"reps": "10-15",
+						"restSeconds": 90,
+						"weight": 120
+					},
+					{
+						"name": "Curl Femoral Tumbado",
+						"muscleGroup": "Isquiotibiales",
+						"sets": 3,
+						"reps": "10-15",
+						"restSeconds": 60,
+						"weight": 30
+					},
+					{
+						"name": "Extensiones de Cuádriceps",
+						"muscleGroup": "Cuádriceps",
+						"sets": 3,
+						"reps": "12-15",
+						"restSeconds": 60,
+						"weight": 40
+					},
+					{
+						"name": "Elevación de Gemelos de Pie",
+						"muscleGroup": "Gemelos",
+						"sets": 3,
+						"reps": "15-20",
+						"restSeconds": 60,
+						"weight": 40
+					}
+				]
+			},
+			{
+				"dayName": "Día 4: Hombro y Brazos",
+				"exercises": [
+					{
+						"name": "Press Militar con Mancuernas (Sentado)",
+						"muscleGroup": "Hombro",
+						"sets": 4,
+						"reps": "8-12",
+						"restSeconds": 90,
+						"weight": 18
+					},
+					{
+						"name": "Elevaciones Laterales con Mancuernas",
+						"muscleGroup": "Hombro",
+						"sets": 4,
+						"reps": "12-15",
+						"restSeconds": 60,
+						"weight": 8
+					},
+					{
+						"name": "Face Pulls (en polea)",
+						"muscleGroup": "Hombro Posterior",
+						"sets": 3,
+						"reps": "15-20",
+						"restSeconds": 60,
+						"weight": 20
+					},
+					{
+						"name": "Curl de Bíceps con Mancuernas Alterno",
+						"muscleGroup": "Bíceps",
+						"sets": 3,
+						"reps": "10-15 por brazo",
+						"restSeconds": 60,
+						"weight": 10
+					},
+					{
+						"name": "Press Francés con Barra Z",
+						"muscleGroup": "Tríceps",
+						"sets": 3,
+						"reps": "10-15",
+						"restSeconds": 60,
+						"weight": 20
+					},
+					{
+						"name": "Plancha (Core)",
+						"muscleGroup": "Abdomen",
+						"sets": 3,
+						"reps": "30-45s",
+						"restSeconds": 60,
+						"weight": 0
+					}
+				]
+			}
+		]
+	}
+}

@@ -79,6 +79,7 @@ dependencies {
     implementation("com.squareup.retrofit2:retrofit:2.11.0")
     implementation("com.squareup.retrofit2:converter-gson:2.11.0")
     implementation(libs.generativeai)
+    implementation(libs.androidx.compose.runtime)
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
@@ -89,4 +90,8 @@ dependencies {
     ksp("com.google.dagger:dagger-compiler:2.56")
     ksp("androidx.room:room-compiler:2.7.2")
     //ksp("com.google.dagger:hilt-compiler:2.56")
+
+    implementation(libs.tehras.charts)
+    implementation(libs.heatmap)
+    implementation(libs.kotlinx.datetime)
 }
