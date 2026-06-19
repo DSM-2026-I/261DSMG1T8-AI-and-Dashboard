@@ -1,9 +1,11 @@
 package app.dsm.fitai.di
 
-import android.content.Context
+import app.dsm.fitai.BuildConfig
 import app.dsm.fitai.data.remote.api.RoutineApi
+import com.google.ai.client.generativeai.GenerativeModel
 import com.google.firebase.auth.FirebaseAuth
 import com.google.firebase.firestore.FirebaseFirestore
+import com.google.gson.Gson
 import dagger.Module
 import dagger.Provides
 import retrofit2.Retrofit
@@ -20,6 +22,17 @@ object AppModule {
     @Provides
     fun provideFirestore(): FirebaseFirestore {
         return FirebaseFirestore.getInstance()
+    }
+
+    @Provides
+    fun provideGson(): Gson = Gson()
+
+    @Provides
+    fun provideGenerativeModel(): GenerativeModel {
+        return GenerativeModel(
+            modelName = "gemini-2.5-flash-lite",
+            apiKey = BuildConfig.API_KEY
+        )
     }
 
     @Provides

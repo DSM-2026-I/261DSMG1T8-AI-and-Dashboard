@@ -1,6 +1,7 @@
 package app.dsm.fitai.di
 
 import app.dsm.fitai.data.repository.AuthRepositoryImpl
+import app.dsm.fitai.data.repository.GeminiRoutineRepositoryImpl
 import app.dsm.fitai.data.repository.RoutineRepositoryImpl
 import app.dsm.fitai.data.repository.UserRepositoryImpl
 import app.dsm.fitai.domain.repository.AuthRepository
@@ -24,7 +25,7 @@ abstract class RepositoryModule {
 
     @Binds
     abstract fun bindRoutineRepository(
-        impl: RoutineRepositoryImpl
+        impl: GeminiRoutineRepositoryImpl
     ): RoutineRepository
 
 }
